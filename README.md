@@ -13,7 +13,7 @@
 - **Interested in:** Web development, automation, open source
 
 ## Connect with Me
-- GitHub: [github.com/sunithaanjalisunithaanjal](https://github.com/sunithaanjalisunithaanjal)
+- GitHub: [github.com/sunithaanjalisunithaanjali](https://github.com/sunithaanjalisunithaanjali)
 - LinkedIn: [(https://www.linkedin.com/in/sunitha-anjali-nenavath)]
 
 ---
